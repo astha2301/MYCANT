@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MYCANT</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(
+          rgba(0, 0, 0, 0.55),
+          rgba(0, 0, 0, 0.55)
+        ),
+        url("background.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+    }
+
+    header {
+      padding: 20px 60px;
+      background-color: rgba(0, 0, 0, 0.45);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #ffcc66;
+    }
+
+    .hero {
+      height: calc(100vh - 80px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background-color: #ff9900;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e68a00;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 10px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+    }
+    .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.logo-container h1 {
+    font-size: 28px;
+    color: #1b5e20;
+    margin: 0;
+}
+ *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg,#ff6b6b,#ffb347,#6c63ff);
+      overflow:hidden;
+    }
+
+    .background{
+      position:absolute;
+      width:100%;
+      height:100%;
+      backdrop-filter: blur(8px);
+    }
+
+    .login-container{
+      position:relative;
+      width:900px;
+      height:550px;
+      background: rgba(255,255,255,0.15);
+      border:1px solid rgba(255,255,255,0.2);
+      border-radius:25px;
+      backdrop-filter: blur(18px);
+      display:flex;
+      overflow:hidden;
+      box-shadow:0 8px 32px rgba(0,0,0,0.2);
+    }
+
+    .left-panel{
+      flex:1;
+      background: linear-gradient(to bottom right,#6c63ff,#8f94fb);
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+      text-align:center;
+    }
+
+    .left-panel h1{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .left-panel p{
+      font-size:16px;
+      opacity:0.9;
+      line-height:1.7;
+    }
+
+    .right-panel{
+      flex:1;
+      background:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .login-box{
+      width:100%;
+      max-width:320px;
+    }
+
+    .login-box h2{
+      text-align:center;
+      margin-bottom:30px;
+      color:#333;
+      font-size:30px;
+    }
+
+    .role-buttons{
+      display:flex;
+      gap:10px;
+      margin-bottom:25px;
+    }
+
+    .role-btn{
+      flex:1;
+      padding:12px;
+      border:none;
+      border-radius:12px;
+      background:#f1f1f1;
+      cursor:pointer;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .role-btn.active{
+      background:#6c63ff;
+      color:white;
+    }
+
+    .input-box{
+      margin-bottom:18px;
+    }
+
+    .input-box input{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:12px;
+      background:#f3f3f3;
+      outline:none;
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    .input-box input:focus{
+      background:#ecebff;
+      border:1px solid #6c63ff;
+    }
+
+    .forgot{
+      text-align:right;
+      margin-bottom:20px;
+    }
+
+    .forgot a{
+      text-decoration:none;
+      color:#6c63ff;
+      font-size:14px;
+    }
+
+    .login-btn{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:12px;
+      background:linear-gradient(to right,#6c63ff,#8f94fb);
+      color:white;
+      font-size:16px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .login-btn:hover{
+      transform:translateY(-2px);
+      box-shadow:0 5px 15px rgba(108,99,255,0.4);
+    }
+
+    .signup{
+      text-align:center;
+      margin-top:20px;
+      font-size:14px;
+      color:#555;
+    }
+
+    .signup a{
+      color:#6c63ff;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    @media(max-width:900px){
+      .login-container{
+        width:95%;
+        height:auto;
+        flex-direction:column;
+      }
+
+      .left-panel{
+        padding:30px;
+      }
+
+      .right-panel{
+        padding:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+    <img src="LOGO.png" alt="SMVIT Canteen Logo" class="logo">
+    <h1>MYCANT</h1>
+</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Offers</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    
+
+  <div class="login-container">
+
+    <div class="left-panel">
+      <h1>MyCant</h1>
+      <p>
+        Smart College Canteen Management System<br>
+        Order food faster, manage canteen operations easily,
+        and enjoy a seamless experience.
+      </p>
+    </div>
+
+    <div class="right-panel">
+
+      <div class="login-box">
+
+        <h2>Login</h2>
+
+        <div class="role-buttons">
+          <button class="role-btn active" onclick="selectRole(this)">
+            Customer
+          </button>
+
+          <button class="role-btn" onclick="selectRole(this)">
+            Staff
+          </button>
+        </div>
+
+        <div class="input-box">
+          <input type="email" placeholder="Enter Email">
+        </div>
+
+        <div class="input-box">
+          <input type="password" placeholder="Enter Password">
+        </div>
+
+        <div class="forgot">
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button class="login-btn">
+          Login
+        </button>
+
+        <div class="signup">
+          Don’t have an account?
+          <a href="#">Register</a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  </section>
+</body>
+</html>
